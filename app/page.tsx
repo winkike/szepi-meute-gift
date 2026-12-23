@@ -86,11 +86,17 @@ export default function Home() {
           <article>
             <small>LIVE / VESZPRÉM</small>
             <h2>MEUTE</h2>
-            <div className="details">
-              <p><small>DÁTUM</small><br /><b>2027. JÚLIUS 16.</b></p>
-              <p><small>KEZDÉS</small><br /><b>21:00</b></p>
-              <p><small>HELYSZÍN</small><br /><b>HISTÓRIA KERT</b></p>
-              <p><small>VÁROS</small><br /><b>VESZPRÉM</b></p>
+            <div className="event-highlight">
+              <div className="event-date">
+                <small>JEGYEZD MEG A DÁTUMOT</small>
+                <strong>2027. JÚLIUS 16.</strong>
+                <span>PÉNTEK · 21:00</span>
+              </div>
+              <div className="event-place">
+                <small>ITT TALÁLKOZUNK</small>
+                <strong>HISTÓRIA KERT</strong>
+                <span>VESZPRÉM</span>
+              </div>
             </div>
             <p><small>BELÉPŐ</small><br /><b>ÁLLÓHELY</b></p>
           </article>
@@ -116,6 +122,14 @@ export default function Home() {
         </section>
       )}
 
+      <div className="pill-parade" aria-hidden="true">
+        <span className="party-pill pill-one">☺</span>
+        <span className="party-pill pill-two">BASS</span>
+        <span className="party-pill pill-three">✳</span>
+        <span className="party-pill pill-four">☺</span>
+        <span className="party-pill pill-five">BOOM</span>
+        <span className="pill-caption">A BASSZUS MOZGATJA ŐKET :D</span>
+      </div>
       <footer>
         TURN IT UP. FEEL IT ALL. — MADE FOR SZEPI · CHRISTMAS 2026
       </footer>
