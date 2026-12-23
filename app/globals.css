@@ -38,3 +38,9 @@ article .event-date span,article .event-place span{display:block!important;margi
 .pill-four{background-image:url('/tablets/tablet-04.svg')!important}
 .pill-five{background-image:url('/tablets/tablet-05.svg')!important}
 @media(max-width:700px){.party-pill{width:58px!important;height:58px!important}}
+
+/* Static footer: no red strip, no floating motion */
+.pill-parade{background:transparent!important;border:0!important;height:100px!important;margin:24px 0 18px!important;overflow:visible!important}
+.party-pill{position:absolute!important;top:18px!important;width:76px!important;height:76px!important;animation:none!important;transform:none!important;filter:drop-shadow(0 5px 5px #0008)!important}
+.pill-one{left:12%!important}.pill-two{left:29%!important;top:18px!important}.pill-three{left:46%!important;top:18px!important}.pill-four{left:63%!important;top:18px!important}.pill-five{left:80%!important;top:18px!important}
+.pill-caption{display:none!important}
