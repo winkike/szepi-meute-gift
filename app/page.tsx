@@ -13,6 +13,19 @@ export default function Home() {
     return () => clearInterval(timer);
   }, []);
 
+  function revealGift() {
+    setOpen(true);
+    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+      window.speechSynthesis.cancel();
+      const whisper = new SpeechSynthesisUtterance('Just an ordinary day... I heard you say...');
+      whisper.lang = 'en-US';
+      whisper.rate = 0.78;
+      whisper.pitch = 0.62;
+      whisper.volume = 0.42;
+      window.speechSynthesis.speak(whisper);
+    }
+  }
+
   const remaining = Math.max(0, eventDate.getTime() - now);
   const units = [
     ['NAP', Math.floor(remaining / 86400000)],
@@ -38,7 +51,7 @@ export default function Home() {
           Van, amit nem lehet becsomagolni.<br />
           Csak átélni. <b>Hangosra fel.</b>
         </p>
-        <button onClick={() => setOpen(true)}>
+        <button onClick={revealGift}>
           {open ? 'TRANSMISSION UNLOCKED' : '✳ NYISD KI AZ AJÁNDÉKOD'}
         </button>
         <div className="equalizer">
@@ -57,7 +70,7 @@ export default function Home() {
           <div className="meute-visual">
             <img
               src="https://img.youtube.com/vi/5pp9vuvJy2w/maxresdefault.jpg"
-              alt="MEUTE élő koncerten, a Simplon hivatalos videójának képkockája"
+              alt="MEUTE élő koncerten"
             />
             <div className="visual-caption">THE SOUND OF MEUTE / LIVE ENERGY</div>
           </div>
