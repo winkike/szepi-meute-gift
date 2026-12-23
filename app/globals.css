@@ -3,21 +3,20 @@
 
 .meute-visual{position:relative;margin:35px 0 28px;overflow:hidden;border:1px solid #ffffff33;background:#170908}.meute-visual img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;filter:contrast(1.08) saturate(.85)}.visual-caption{position:absolute;left:18px;bottom:15px;font:10px 'DM Mono';letter-spacing:.18em;color:#fff;text-shadow:0 2px 8px #000}.music-player{margin:28px 0 42px;padding:24px;border:1px solid #f12b2266;background:linear-gradient(135deg,#260b0b,#0d0d0d);text-align:left}.music-player>div:first-child small{font:10px 'DM Mono';letter-spacing:.18em;color:#f12b22}.music-player>div:first-child h3{font:900 30px 'Barlow Condensed';letter-spacing:.04em;color:#fff;margin:8px 0}.music-player>div:first-child p{font-size:12px;color:#aaa;margin:0 0 18px}.video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#000}.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.note{font:11px 'DM Mono';color:#999;margin-top:28px}@media(max-width:700px){.music-player{padding:16px}.meute-visual{margin-top:25px}}
 
-/* Make the concert essentials impossible to miss */
-.event-highlight{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0 30px}
-.event-date,.event-place{position:relative;overflow:hidden;padding:25px 20px;text-align:center;border:1px solid #f12b22;background:linear-gradient(135deg,#50100d,#190909 75%);box-shadow:0 0 28px #f12b2226}
-.event-date:before,.event-place:before{content:'';position:absolute;inset:5px;border:1px solid #ffffff20;pointer-events:none}
-.event-date small,.event-place small{display:block;font:10px 'DM Mono';letter-spacing:.18em;color:#ffaaa0;margin-bottom:12px}
-.event-date strong,.event-place strong{display:block;font:900 clamp(25px,4vw,42px)/1 'Barlow Condensed';color:#fff;letter-spacing:.02em}
-.event-date span,.event-place span{display:block;margin-top:12px;font:12px 'DM Mono';letter-spacing:.15em;color:#ff6259}
-.event-date strong{font-size:clamp(28px,4.4vw,48px)}
-.pill-parade{height:94px;position:relative;overflow:hidden;margin:34px calc(clamp(20px,5vw,76px)*-1) 28px;border-block:1px solid #ffffff1c;background:linear-gradient(90deg,#090909,#240907,#090909)}
-.party-pill{position:absolute;top:24px;left:-90px;width:66px;height:29px;border:2px solid #fff8;border-radius:30px;display:grid;place-items:center;font:9px 'DM Mono';font-weight:bold;color:#fff;box-shadow:0 5px 16px #0009;animation:pill-roll 12s linear infinite}
-.pill-one{background:linear-gradient(90deg,#f12b22 50%,#eee 50%);animation-delay:-2s}
-.pill-two{top:48px;background:linear-gradient(90deg,#f4c542 50%,#e94a9b 50%);animation-delay:-7s}
-.pill-three{top:12px;background:linear-gradient(90deg,#30c6a0 50%,#eee 50%);animation-delay:-10s}
-.pill-four{top:54px;background:linear-gradient(90deg,#8065e8 50%,#f2a4c7 50%);animation-delay:-4s}
-.pill-five{top:30px;background:linear-gradient(90deg,#f12b22 50%,#ffb52e 50%);animation-delay:-6s}
-.pill-caption{position:absolute;right:18px;bottom:7px;font:8px 'DM Mono';letter-spacing:.14em;color:#aaa}
-@keyframes pill-roll{0%{transform:translateX(0) rotate(0)}100%{transform:translateX(calc(100vw + 180px)) rotate(900deg)}}
-@media(max-width:700px){.event-highlight{grid-template-columns:1fr}.event-date,.event-place{padding:22px 14px}.pill-caption{right:8px;font-size:7px}}
+
+/* Stronger event hierarchy and clearly visible playful capsule parade */
+article .event-highlight{display:grid!important;grid-template-columns:1fr 1fr!important;gap:14px!important;margin:28px 0 32px!important}
+article .event-date,article .event-place{display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:145px;padding:24px 14px!important;text-align:center!important;border:2px solid #f12b22!important;background:linear-gradient(145deg,#64130f 0%,#260b0a 58%,#120909 100%)!important;box-shadow:0 0 30px #f12b2240,inset 0 0 22px #f12b2218!important}
+article .event-date small,article .event-place small{display:block!important;font:11px 'DM Mono'!important;letter-spacing:.18em!important;color:#ffb0a8!important;margin:0 0 13px!important}
+article .event-date strong,article .event-place strong{display:block!important;font:900 clamp(30px,4.8vw,52px)/.98 'Barlow Condensed'!important;color:#fff!important;letter-spacing:.015em!important}
+article .event-date span,article .event-place span{display:block!important;margin-top:12px!important;font: bold 14px 'DM Mono'!important;letter-spacing:.13em!important;color:#ff7168!important}
+.pill-parade{height:112px!important;position:relative!important;overflow:hidden!important;margin:36px calc(clamp(20px,5vw,76px)*-1) 28px!important;border-block:1px solid #ffffff25!important;background:linear-gradient(90deg,#090909,#310b0a 50%,#090909)!important}
+.party-pill{position:absolute!important;left:var(--x)!important;top:var(--y)!important;width:82px!important;height:38px!important;border:2px solid #ffffffcc!important;border-radius:30px!important;display:grid!important;place-items:center!important;font:900 11px 'DM Mono'!important;color:#181010!important;box-shadow:0 7px 18px #000b,inset 0 2px 3px #fff9!important;animation:capsule-bob 2.4s ease-in-out infinite alternate!important}
+.pill-one{--x:5%;--y:18px;background:linear-gradient(90deg,#ff4b45 0 48%,#fff0d7 48% 100%)!important;animation-delay:-.4s!important}
+.pill-two{--x:25%;--y:53px;background:linear-gradient(90deg,#ffe45c 0 48%,#ff8bc5 48% 100%)!important;animation-delay:-1.3s!important}
+.pill-three{--x:48%;--y:13px;background:linear-gradient(90deg,#53e0bd 0 48%,#f4f4f4 48% 100%)!important;animation-delay:-.8s!important}
+.pill-four{--x:70%;--y:55px;background:linear-gradient(90deg,#9b83ff 0 48%,#ffc1dc 48% 100%)!important;animation-delay:-1.8s!important}
+.pill-five{--x:88%;--y:18px;background:linear-gradient(90deg,#ff5a37 0 48%,#ffd34e 48% 100%)!important;animation-delay:-1s!important}
+.pill-caption{position:absolute!important;right:12px!important;bottom:5px!important;font:8px 'DM Mono'!important;letter-spacing:.14em!important;color:#ddd!important}
+@keyframes capsule-bob{from{transform:translateY(-5px) rotate(-13deg)}to{transform:translateY(5px) rotate(13deg)}}
+@media(max-width:700px){article .event-highlight{grid-template-columns:1fr!important}.pill-parade{height:125px!important}.party-pill{transform:scale(.78)}.pill-one{--x:3%}.pill-two{--x:23%}.pill-three{--x:45%}.pill-four{--x:66%}.pill-five{--x:84%}.pill-caption{font-size:7px!important}}
