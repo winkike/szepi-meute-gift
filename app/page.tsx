@@ -15,15 +15,6 @@ export default function Home() {
 
   function revealGift() {
     setOpen(true);
-    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-      window.speechSynthesis.cancel();
-      const whisper = new SpeechSynthesisUtterance('Just an ordinary day... I heard you say...');
-      whisper.lang = 'en-US';
-      whisper.rate = 0.78;
-      whisper.pitch = 0.62;
-      whisper.volume = 0.42;
-      window.speechSynthesis.speak(whisper);
-    }
   }
 
   const remaining = Math.max(0, eventDate.getTime() - now);
