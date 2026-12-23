@@ -20,3 +20,12 @@ article .event-date span,article .event-place span{display:block!important;margi
 .pill-caption{position:absolute!important;right:12px!important;bottom:5px!important;font:8px 'DM Mono'!important;letter-spacing:.14em!important;color:#ddd!important}
 @keyframes capsule-bob{from{transform:translateY(-5px) rotate(-13deg)}to{transform:translateY(5px) rotate(13deg)}}
 @media(max-width:700px){article .event-highlight{grid-template-columns:1fr!important}.pill-parade{height:125px!important}.party-pill{transform:scale(.78)}.pill-one{--x:3%}.pill-two{--x:23%}.pill-three{--x:45%}.pill-four{--x:66%}.pill-five{--x:84%}.pill-caption{font-size:7px!important}}
+
+/* Photographic pressed-tablet look: crop individual tablets from a real-world reference photo */
+.party-pill{width:62px!important;height:62px!important;border:0!important;border-radius:50%!important;background-image:url('https://www.n-tv.de/img/3668524/1404917105/Img_16_9/1200/ecstasy.jpg')!important;background-size:310px 310px!important;background-repeat:no-repeat!important;box-shadow:0 7px 17px #000b,0 0 0 2px #ffffff38!important;animation:capsule-bob 2.4s ease-in-out infinite alternate!important}
+.pill-one{background-position:-80px -15px!important}
+.pill-two{background-position:-180px -100px!important}
+.pill-three{background-position:-5px -100px!important}
+.pill-four{background-position:-110px -190px!important}
+.pill-five{background-position:-205px -205px!important}
+@media(max-width:700px){.party-pill{width:48px!important;height:48px!important;background-size:240px 240px!important}.pill-one{background-position:-62px -12px!important}.pill-two{background-position:-140px -78px!important}.pill-three{background-position:-4px -78px!important}.pill-four{background-position:-85px -148px!important}.pill-five{background-position:-158px -158px!important}}
