@@ -29,3 +29,12 @@ article .event-date span,article .event-place span{display:block!important;margi
 .pill-four{background-position:-110px -190px!important}
 .pill-five{background-position:-205px -205px!important}
 @media(max-width:700px){.party-pill{width:48px!important;height:48px!important;background-size:240px 240px!important}.pill-one{background-position:-62px -12px!important}.pill-two{background-position:-140px -78px!important}.pill-three{background-position:-4px -78px!important}.pill-four{background-position:-85px -148px!important}.pill-five{background-position:-158px -158px!important}}
+
+/* Each tablet is its own transparent SVG cut-out asset */
+.party-pill{width:76px!important;height:76px!important;border:0!important;border-radius:0!important;background-color:transparent!important;background-repeat:no-repeat!important;background-position:center!important;background-size:contain!important;box-shadow:none!important;filter:drop-shadow(0 7px 7px #000b)!important}
+.pill-one{background-image:url('/tablets/tablet-01.svg')!important}
+.pill-two{background-image:url('/tablets/tablet-02.svg')!important}
+.pill-three{background-image:url('/tablets/tablet-03.svg')!important}
+.pill-four{background-image:url('/tablets/tablet-04.svg')!important}
+.pill-five{background-image:url('/tablets/tablet-05.svg')!important}
+@media(max-width:700px){.party-pill{width:58px!important;height:58px!important}}
