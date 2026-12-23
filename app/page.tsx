@@ -123,11 +123,11 @@ export default function Home() {
       )}
 
       <div className="pill-parade" aria-hidden="true">
-        <span className="party-pill pill-one">☺</span>
-        <span className="party-pill pill-two">BASS</span>
-        <span className="party-pill pill-three">✳</span>
-        <span className="party-pill pill-four">☺</span>
-        <span className="party-pill pill-five">BOOM</span>
+        <span className="party-pill pill-one" aria-label="színes préselt tabletta" />
+        <span className="party-pill pill-two" aria-label="színes préselt tabletta" />
+        <span className="party-pill pill-three" aria-label="színes préselt tabletta" />
+        <span className="party-pill pill-four" aria-label="színes préselt tabletta" />
+        <span className="party-pill pill-five" aria-label="színes préselt tabletta" />
         <span className="pill-caption">A BASSZUS MOZGATJA ŐKET :D</span>
       </div>
       <footer>
