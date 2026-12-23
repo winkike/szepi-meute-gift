@@ -54,6 +54,31 @@ export default function Home() {
           <h2>MEUTE<span>.</span></h2>
           <h3>TECHNO. BUT MAKE IT BRASS.</h3>
 
+          <div className="meute-visual">
+            <img
+              src="https://img.youtube.com/vi/5pp9vuvJy2w/maxresdefault.jpg"
+              alt="MEUTE élő koncerten, a Simplon hivatalos videójának képkockája"
+            />
+            <div className="visual-caption">THE SOUND OF MEUTE / LIVE ENERGY</div>
+          </div>
+
+          <div className="music-player">
+            <div>
+              <small>PRESS PLAY / TURN IT UP</small>
+              <h3>MEUTE — SIMPLON</h3>
+              <p>Hivatalos MEUTE-videó · Hang és koncertképek</p>
+            </div>
+            <div className="video-frame">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/5pp9vuvJy2w?rel=0"
+                title="MEUTE - Simplon (official video)"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerPolicy="strict-origin-when-cross-origin"
+                allowFullScreen
+              />
+            </div>
+          </div>
+
           <article>
             <small>LIVE / VESZPRÉM</small>
             <h2>MEUTE</h2>
