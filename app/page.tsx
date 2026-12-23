@@ -69,7 +69,7 @@ export default function Home() {
 
           <div className="meute-visual">
             <img
-              src="https://img.youtube.com/vi/5pp9vuvJy2w/maxresdefault.jpg"
+              src="https://img.youtube.com/vi/NYtjttnp1Rs/maxresdefault.jpg"
               alt="MEUTE élő koncerten"
             />
             <div className="visual-caption">THE SOUND OF MEUTE / LIVE ENERGY</div>
@@ -78,12 +78,12 @@ export default function Home() {
           <div className="music-player">
             <div>
               <small>PRESS PLAY / TURN IT UP</small>
-              <h3>MEUTE — SIMPLON</h3>
-              <p>Hivatalos MEUTE-videó · Hang és koncertképek</p>
+              <h3>A KIVÁLASZTOTT RÉSZ / LOOP</h3>
+              <p>YouTube-részlet · 1:12-től ismételve</p>
             </div>
             <div className="video-frame">
               <iframe
-                src="https://www.youtube-nocookie.com/embed/5pp9vuvJy2w?rel=0"
+                src="https://www.youtube-nocookie.com/embed/NYtjttnp1Rs?start=72&autoplay=1&loop=1&playlist=NYtjttnp1Rs&rel=0"
                 title="MEUTE - Simplon (official video)"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerPolicy="strict-origin-when-cross-origin"
