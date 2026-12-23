@@ -83,7 +83,7 @@ export default function Home() {
             </div>
             <div className="video-frame">
               <iframe
-                src="https://www.youtube-nocookie.com/embed/NYtjttnp1Rs?start=72&autoplay=1&loop=1&playlist=NYtjttnp1Rs&rel=0"
+                src="https://www.youtube-nocookie.com/embed/NYtjttnp1Rs?start=75&end=90&autoplay=1&loop=1&playlist=NYtjttnp1Rs&rel=0"
                 title="MEUTE - Simplon (official video)"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerPolicy="strict-origin-when-cross-origin"
